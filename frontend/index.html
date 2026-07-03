@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>农业数据分析可视化平台</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/agri-data-icon-style-2-flat.svg" type="image/x-icon">
+</head>
+
+<body>
+    <canvas id="particle-canvas"></canvas>
+    <div class="loading-page">
+        <img src="images/loading_gif.gif" alt="loading_gif">
+    </div>
+
+    <header class="web-head">
+        <div class="head-left">IN3375 课程项目</div>
+        <h1 class="head-title">农业数据分析可视化平台</h1>
+        <div class="head-right">
+            <div id="clock-date"></div>
+            <div id="clock-time"></div>
+        </div>
+    </header>
+
+    <main class="dashboard-grid">
+        <!-- 左上: 数据集热力图 (跨2行) -->
+        <div class="boxall grid-heatmap" id="panel-heatmap">
+            <h3 class="panel-title">数据集热力图</h3>
+            <div class="panel-body"><div class="chart-container"></div></div>
+        </div>
+
+        <!-- 中上: 数据集概览 -->
+        <div class="boxall grid-dataset" id="panel-dataset">
+            <h3 class="panel-title">数据集</h3>
+            <div class="panel-body overview-cards"></div>
+        </div>
+
+        <!-- 右上: 数据集表格 -->
+        <div class="boxall grid-table" id="panel-table">
+            <h3 class="panel-title">数据集</h3>
+            <div class="panel-body data-table-wrap"></div>
+        </div>
+
+        <!-- 中中: 农情数据 -->
+        <div class="boxall grid-agri" id="panel-agri">
+            <h3 class="panel-title">农情数据</h3>
+            <div class="panel-body"><div class="chart-container"></div></div>
+        </div>
+
+        <!-- 右中: 产量分布 -->
+        <div class="boxall grid-yield" id="panel-yield">
+            <h3 class="panel-title">产量分布</h3>
+            <div class="panel-body"><div class="chart-container"></div></div>
+        </div>
+
+        <!-- 左下: 线性回归 -->
+        <div class="boxall grid-regression" id="panel-regression">
+            <h3 class="panel-title">线性回归</h3>
+            <div class="panel-body"><div class="chart-container"></div></div>
+        </div>
+
+        <!-- 中下: 产量预测 -->
+        <div class="boxall grid-predict" id="panel-predict">
+            <h3 class="panel-title">产量预测</h3>
+            <div class="panel-body"><div class="chart-container"></div></div>
+        </div>
+
+        <!-- 右下: 灾害天气 -->
+        <div class="boxall grid-weather" id="panel-weather">
+            <h3 class="panel-title">灾害天气</h3>
+            <div class="panel-body weather-wrap"></div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+    <script src="JS/main.js"></script>
+    <script src="JS/dashboard.js"></script>
+</body>
+</html>

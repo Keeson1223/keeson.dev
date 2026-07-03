@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ML 模型产物
+backend/saved_models/*.pkl
+
+# IDE
+.vscode/
+.idea/
+External Libraries/
+*.iml
+
+# Node
+node_modules/
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 环境
+.env
+*.log
